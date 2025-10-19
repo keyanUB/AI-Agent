@@ -52,6 +52,7 @@ Research on protecting AI agents from security threats:
 
 Research on safety considerations and reasoning capabilities in AI systems:
 
+- **When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents** - [Paper](https://arxiv.org/abs/2507.09329)
 - **SAFECHAIN: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities** - [Paper](https://arxiv.org/pdf/2502.12025)
 - **Are Smarter LLMs Safer? Exploring Safety-Reasoning Trade-offs in Prompting and Fine-Tuning** - [Paper](https://arxiv.org/pdf/2502.09673)
 - **Challenges in Ensuring AI Safety in DeepSeek-R1 Models: The Shortcomings of Reinforcement Learning Strategies** - [Paper](https://arxiv.org/pdf/2501.17030v1)
@@ -67,6 +68,7 @@ Research on safety considerations and reasoning capabilities in AI systems:
 Practical tools and platforms for evaluating AI agent security:
 
 - **SecCodePLT: A Unified Platform for Evaluating the Security of Code GenAI** - [Website](https://seccodeplt.github.io) | [Dataset](https://huggingface.co/datasets/Virtue-AI-HUB/SecCodePLT) | [Paper](https://arxiv.org/pdf/2410.11096)
+- **OpenHands: An Open Platform for AI Software Developers as Generalist Agents** - [Website](https://www.zdoc.app/en/All-Hands-AI/OpenHands?lang=en) | [Paper](https://arxiv.org/abs/2407.16741)
 
 ## Articles and Resources
 
