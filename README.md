@@ -53,15 +53,8 @@ Research on protecting AI agents from security threats:
 ### Safety and Reasoning
 
 Research on safety considerations and reasoning capabilities in AI systems:
-- **SAFECHAIN: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities** - [Paper](https://arxiv.org/pdf/2502.12025)
-- **Are Smarter LLMs Safer? Exploring Safety-Reasoning Trade-offs in Prompting and Fine-Tuning** - [Paper](https://arxiv.org/pdf/2502.09673)
-- **Challenges in Ensuring AI Safety in DeepSeek-R1 Models: The Shortcomings of Reinforcement Learning Strategies** - [Paper](https://arxiv.org/pdf/2501.17030v1)
-- **A Mousetrap: Fooling Large Reasoning Models for Jailbreak with Chain of Iterative Chaos** - [Paper](https://arxiv.org/pdf/2502.15806)
-- **Enhancing Model Defense Against Jailbreaks with Proactive Safety Reasoning** - [Paper](https://arxiv.org/pdf/2501.19180)
-- **Safety at Scale: A Comprehensive Survey of Large Model Safety** - [Paper](https://arxiv.org/pdf/2502.05206)
-- **Rethinking Bottlenecks in Safety Fine-Tuning of Vision Language Models** - [Paper](https://arxiv.org/pdf/2501.18533)
-- **OVERTHINK: Slowdown Attacks on Reasoning LLMs** - [Paper](https://arxiv.org/pdf/2502.02542)
-- **Demystifying Long Chain-of-Thought Reasoning in LLMs** - [Paper](https://arxiv.org/abs/2502.03373)
+
+*Note: This section is being updated to include only verified and published research papers. Papers with future publication dates have been temporarily removed pending verification of their arXiv IDs.*
 
 ## Tools and Platforms
 
