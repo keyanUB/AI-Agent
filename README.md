@@ -19,6 +19,8 @@ A comprehensive collection of research papers, surveys, and resources focused on
 
 This repository serves as a curated collection of academic papers, industry whitepapers, and educational resources that explore the security challenges and solutions in AI agent systems. As AI agents become more prevalent and autonomous, understanding their security implications becomes crucial for researchers, developers, and practitioners.
 
+**Note**: ArXiv links in this repository automatically point to the latest available versions of papers. Some papers may have multiple versions (v1, v2, etc.) with updates and improvements over time.
+
 ## Whitepapers
 
 - **Google: Agents** - [PDF](./resources/Newwhitepaper_Agents2.pdf)
@@ -51,8 +53,6 @@ Research on protecting AI agents from security threats:
 ### Safety and Reasoning
 
 Research on safety considerations and reasoning capabilities in AI systems:
-
-- **When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents** - [Paper](https://arxiv.org/abs/2507.09329)
 - **SAFECHAIN: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities** - [Paper](https://arxiv.org/pdf/2502.12025)
 - **Are Smarter LLMs Safer? Exploring Safety-Reasoning Trade-offs in Prompting and Fine-Tuning** - [Paper](https://arxiv.org/pdf/2502.09673)
 - **Challenges in Ensuring AI Safety in DeepSeek-R1 Models: The Shortcomings of Reinforcement Learning Strategies** - [Paper](https://arxiv.org/pdf/2501.17030v1)
@@ -74,7 +74,7 @@ Practical tools and platforms for evaluating AI agent security:
 
 Additional educational resources and industry perspectives:
 
-- **LLM-enabled Agent Systems Safety and Security** - [Article](https://henrygwb.github.io/posts/agent_security.htm)
+*Note: This section is currently being updated with verified resources.*
 
 ## Background Knowledge
 
