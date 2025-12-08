@@ -74,7 +74,7 @@ Practical tools and platforms for evaluating AI agent security:
 
 Additional educational resources and industry perspectives:
 
-- **LLM-enabled Agent Systems Safety and Security** - [Article](https://henrygwb.github.io/posts/agent_security.htm)
+- **AI Agent Security: Taxonomy, Status, and Future** - [GitHub Repository](https://github.com/ucsb-mlsec/Awesome-Agent-Security)
 
 ## Background Knowledge
 
